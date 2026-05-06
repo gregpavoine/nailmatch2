@@ -1,0 +1,404 @@
+{
+  "polishes": [
+    {
+      "id": "spr-001",
+      "name": "Pétale de Rose",
+      "brand": "Chanel",
+      "hex": "#E8B4B8",
+      "season": "spring",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Un rose délicate qui illumine les teints warm avec une lumineuxité romantique."
+    },
+    {
+      "id": "spr-002",
+      "name": "Corail Fresa",
+      "brand": "Dior",
+      "hex": "#FF6F61",
+      "season": "spring",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Corail vibrants qui complète les sous-teints chaudes et apporte un boost d'énergie."
+    },
+    {
+      "id": "spr-003",
+      "name": "Pêche Melba",
+      "brand": "Yves Saint Laurent",
+      "hex": "#FFCBA4",
+      "season": "spring",
+      "undertone": "warm",
+      "finish": "nacre",
+      "description": "Pêche doux avec reflets nacrés, idéal pour les printemps qui cherchent subtilité."
+    },
+    {
+      "id": "spr-004",
+      "name": "Baiser Sucré",
+      "brand": "Burberry",
+      "hex": "#F4C2C2",
+      "season": "spring",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Rose poudré élégant qui s'harmonise parfaitement avec les carnations claires."
+    },
+    {
+      "id": "spr-005",
+      "name": "Mimosa",
+      "brand": "Guerlain",
+      "hex": "#FFD700",
+      "season": "spring",
+      "undertone": "warm",
+      "finish": "shimmer",
+      "description": "Jaune-or lumineux captures l'essence du printemps avec élégance."
+    },
+    {
+      "id": "spr-006",
+      "name": "Pastel Garden",
+      "brand": "Essie",
+      "hex": "#B5EAD7",
+      "season": "spring",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Vert pastel rafraîchissant qui met en valeur les teints warm et lumineuses."
+    },
+    {
+      "id": "spr-007",
+      "name": "Cherry Blossom",
+      "brand": "OPI",
+      "hex": "#FFB7C5",
+      "season": "spring",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Hommage au fleur de cerisier, ce rose Sakura incarne la douceur printanière."
+    },
+    {
+      "id": "spr-008",
+      "name": "Lemon Meringue",
+      "brand": "Chanel",
+      "hex": "#FFFACD",
+      "season": "spring",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Jaune citron pâle apporte une touche de soleil aux teints claires."
+    },
+    {
+      "id": "spr-009",
+      "name": "Sunset Glow",
+      "brand": "Dior",
+      "hex": "#FF9966",
+      "season": "spring",
+      "undertone": "warm",
+      "finish": "shimmer",
+      "description": "Orange corail avec shimmer golden, parfait pour les journées ensoleillées."
+    },
+    {
+      "id": "spr-010",
+      "name": "Tutti Frutti",
+      "brand": "Yves Saint Laurent",
+      "hex": "#FF69B4",
+      "season": "spring",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Rose vif et joyeux qui célèbre la活力 du printemps."
+    },
+    {
+      "id": "sum-001",
+      "name": "Fuchsia Éclat",
+      "brand": "Chanel",
+      "hex": "#FF00FF",
+      "season": "summer",
+      " undertone": "cool",
+      "finish": "crème",
+      "description": "Fuchsia Statements qui illumine les teints cool avec audace."
+    },
+    {
+      "id": "sum-002",
+      "name": "Bleuelektric",
+      "brand": "Dior",
+      "hex": "#00BFFF",
+      "season": "summer",
+      " undertone": "cool",
+      "finish": "shimmer",
+      "description": "Bleu électrique vibrant, inspiration directe des eaux tropicales."
+    },
+    {
+      "id": "sum-003",
+      "name": "Coconut Pearl",
+      "brand": "Guerlain",
+      "hex": "#F5F5DC",
+      "season": "summer",
+      " undertone": "neutral",
+      "finish": "nacre",
+      "description": "Nude perlé sophistiqué, favori des été pour sa luminosité subtile."
+    },
+    {
+      "id": "sum-004",
+      "name": "Tropical Sunset",
+      "brand": "OPI",
+      "hex": "#FF4500",
+      "season": "summer",
+      "undertone": "warm",
+      "finish": "shimmer",
+      "description": "Rouge-orange incandescent avec reflets dorés, captures le coucher de soleil."
+    },
+    {
+      "id": "sum-005",
+      "name": "Aqua Marine",
+      "brand": "Essie",
+      "hex": "#7FFFD4",
+      "season": "summer",
+      " undertone": "cool",
+      "finish": "crème",
+      "description": "Vert d'eau cristallin qui reflète les paradis tropicaux."
+    },
+    {
+      "id": "sum-006",
+      "name": "Orchid Myth",
+      "brand": "Chanel",
+      "hex": "#DA70D6",
+      "season": "summer",
+      " undertone": "cool",
+      "finish": "shimmer",
+      "description": "Violet orchid avec shimmer, mystère et élégance暑期."
+    },
+    {
+      "id": "sum-007",
+      "name": "Coral Reef",
+      "brand": "Yves Saint Laurent",
+      "hex": "#FF7F50",
+      "season": "summer",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Corail vrai rappelant les coralaux цветов, vibrant et estival."
+    },
+    {
+      "id": "sum-008",
+      "name": "Lagon Bleu",
+      "brand": "Dior",
+      "hex": "#009B90",
+      "season": "summer",
+      " undertone": "cool",
+      "finish": "crème",
+      "description": "Vert lagoon profond, évasion marine en format vernis."
+    },
+    {
+      "id": "sum-009",
+      "name": "Plumeria",
+      "brand": "OPI",
+      "hex": "#FFB6C1",
+      "season": "summer",
+      " undertone": "cool",
+      "finish": "nacre",
+      "description": "Rose fleur exotique avec reflets nacrés, romance tropicale."
+    },
+    {
+      "id": "sum-010",
+      "name": "Midnight Mango",
+      "brand": "Essie",
+      "hex": "#FF8C00",
+      "season": "summer",
+      "undertone": "warm",
+      "finish": "shimmer",
+      "description": "Orange mangue avec shimmerfestif, energía tropicale"
+    },
+    {
+      "id": "aut-001",
+      "name": "Brique Rouge",
+      "brand": "Chanel",
+      "hex": "#9B111E",
+      "season": "autumn",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Rouge brique profond incarne l'essence de l'automne."
+    },
+    {
+      "id": "aut-002",
+      "name": "Terre Cuite",
+      "brand": "Dior",
+      "hex": "#E2725B",
+      "season": "autumn",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Terranacottachaud, connected à la nature automnale."
+    },
+    {
+      "id": "aut-003",
+      "name": "Or Enroulé",
+      "brand": "Yves Saint Laurent",
+      "hex": "#CFB53B",
+      "season": "autumn",
+      "undertone": "warm",
+      "finish": "shimmer",
+      "description": "Or ancien avec shimmer, luxe automnal aux reflets dorés."
+    },
+    {
+      "id": "aut-004",
+      "name": "Feuille Morte",
+      "brand": "Guerlain",
+      "hex": "#C19A6B",
+      "season": "autumn",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Brun feuilles mortes, connexion nature et cosiness."
+    },
+    {
+      "id": "aut-005",
+      "name": "Velours Bordeaux",
+      "brand": "Burberry",
+      "hex": "#722F37",
+      "season": "autumn",
+      " undertone": "cool",
+      "finish": "crème",
+      "description": "Bordeaux velours, profondeuret sophistication."
+    },
+    {
+      "id": "aut-006",
+      "name": "Noisette",
+      "brand": "OPI",
+      "hex": "#8B4513",
+      "season": "autumn",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Brun noisette, warmthcozy de l'automne."
+    },
+    {
+      "id": "aut-007",
+      "name": "Cuivre Antique",
+      "brand": "Essie",
+      "hex": "#B87333",
+      "season": "autumn",
+      "undertone": "warm",
+      "finish": "shimmer",
+      "description": "Cuivre oxidisé avec shimmer, patine automnale authentique."
+    },
+    {
+      "id": "aut-008",
+      "name": "Sauge Verte",
+      "brand": "Chanel",
+      "hex": "#9DC183",
+      "season": "autumn",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Vert sauge, apaisant et conecté aux plantes."
+    },
+    {
+      "id": "aut-009",
+      "name": "Ambre",
+      "brand": "Dior",
+      "hex": "#FFBF00",
+      "season": "autumn",
+      "undertone": "warm",
+      "finish": "crème",
+      "description": "Ambre miel, chaleur luminosity d'automne."
+    },
+    {
+      "id": "aut-010",
+      "name": "Prune",
+      "brand": "Yves Saint Laurent",
+      "hex": "#8E4585",
+      "season": "autumn",
+      " undertone": "cool",
+      "finish": "crème",
+      "description": "Prune，深邃automnale, profondeur et mystère."
+    },
+    {
+      "id": "win-001",
+      "name": "Rouge Noir",
+      "brand": "Chanel",
+      "hex": "#900020",
+      "season": "winter",
+      " undertone": "cool",
+      "finish": "crème",
+      "description": "Bordeaux profonde, élégancewinter absolu."
+    },
+    {
+      "id": "win-002",
+      "name": "Noir Absolu",
+      "brand": "Dior",
+      "hex": "#000000",
+      "season": "winter",
+      " undertone": "neutral",
+      "finish": "crème",
+      "description": "Noir pur, statement fort et sophistiqué."
+    },
+    {
+      "id": "win-003",
+      "name": "Argent Glacé",
+      "brand": "Yves Saint Laurent",
+      "hex": "#C0C0C0",
+      "season": "winter",
+      " undertone": "cool",
+      "finish": "shimmer",
+      "description": "Argent frosty avec shimmer cristallin, élégant glacé."
+    },
+    {
+      "id": "win-004",
+      "name": "Bleu Nuit",
+      "brand": "Guerlain",
+      "hex": "#000080",
+      "season": "winter",
+      " undertone": "cool",
+      "finish": "crème",
+      "description": "Bleu nuit深, mystère et élégance nocturne."
+    },
+    {
+      "id": "win-005",
+      "name": "Blanc Pur",
+      "brand": "Burberry",
+      "hex": "#FFFAFA",
+      "season": "winter",
+      " undertone": "neutral",
+      "finish": "crème",
+      "description": "Blanc pur, classicisme élégant et minimal."
+    },
+    {
+      "id": "win-006",
+      "name": "Gris Anthracite",
+      "brand": "OPI",
+      "hex": "#383838",
+      "season": "winter",
+      " undertone": "cool",
+      "finish": "crème",
+      "description": "Gris Anthracite, modernisme et raffinement."
+    },
+    {
+      "id": "win-007",
+      "name": "Bourgogne",
+      "brand": "Essie",
+      "hex": "#800020",
+      "season": "winter",
+      " undertone": "cool",
+      "finish": "crème",
+      "description": "Bourgogne royal, profond et luxueux."
+    },
+    {
+      "id": "win-008",
+      "name": "Or Metallic",
+      "brand": "Chanel",
+      "hex": "#D4AF37",
+      "season": "winter",
+      "undertone": "warm",
+      "finish": "metallic",
+      "description": "Or metallique, luxe festif et celebration."
+    },
+    {
+      "id": "win-009",
+      "name": "Sapphire",
+      "brand": "Dior",
+      "hex": "#0F52BA",
+      "season": "winter",
+      " undertone": "cool",
+      "finish": "crème",
+      "description": "Bleu saphir, royal profond et élégant."
+    },
+    {
+      "id": "win-010",
+      "name": "Platine",
+      "brand": "Yves Saint Laurent",
+      "hex": "#E5E4E2",
+      "season": "winter",
+      " undertone": "cool",
+      "finish": "metallic",
+      "description": "Platine metallique, luxe contemporain."
+    }
+  ]
+}
